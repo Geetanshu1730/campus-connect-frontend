@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react';
-import { getToken, saveToken, clearToken, loginUser, registerUser, getMe } from '../../campus-connectApi/src/api';
+import { getToken, saveToken, clearToken, loginUser, registerUser, getMe } from './api.jsx';
 
 const AuthContext = createContext(null);
 
